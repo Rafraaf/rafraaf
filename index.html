@@ -105,6 +105,8 @@ section.block > h2 { font-size: clamp(1.6rem, 3.5vw, 2.1rem); font-weight: 700; 
 .card .tag { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
 .card p { color: var(--muted); font-size: 0.98rem; }
 .card .ar-title { font-family: var(--font-arabic); font-size: 1.15rem; color: var(--accent-ink); }
+.card .role-line { color: var(--accent-ink); font-weight: 600; font-size: 0.95rem; }
+#view-about .cols { grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 300px)); justify-content: center; }
 .card .links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: auto; padding-top: 10px; font-weight: 600; font-size: 0.95rem; }
 .card .award { color: var(--ink); font-size: 0.92rem; }
 
@@ -306,11 +308,12 @@ footer.site { padding-block: 32px 40px; border-top: 1px solid var(--line); color
 
       <section class="block">
         <h2 data-ar="أفلام قصيرة">Short films</h2>
-        <p class="lede" data-ar="أفلام قصيرة من كتابة وإخراج وإنتاج المؤسِّسة مريم خياط، و&quot;سليق&quot; من إنتاجها">Short films written, directed and produced by founder Mariam Khayat, and Saleeg, which she produced</p>
+        <p class="lede" data-ar="أفلام قصيرة للمؤسِّسة مريم خياط">Short films by founder Mariam Khayat</p>
         <div class="cols">
           <article class="card">
             <img class="poster" data-src="TMFA_Poster" data-ext="poster" alt="Poster for The Menace from Above" data-ar-alt="ملصق فيلم وحش من السماء" hidden>
             <h3 data-ar="وحش من السماء">The Menace from Above</h3>
+            <p class="role-line" data-ar="كاتبة، مخرجة، منتجة">Writer, Director, Producer</p>
             <p data-ar="في أعماق البحر الأحمر، تضطر سمكة سعيدة إلى خوض رحلة لإنقاذ الكائنات البحرية من الوحش الذي لا روح له، قبل أن يقتل كل الكائنات تحت الماء.">In the shallow waters of the Red Sea, a happy-go-lucky fish sets out to save the sea creatures from a soulless monster.</p>
             <div class="links">
               <a href="https://www.netflix.com/watch/81780065" target="_blank" rel="noopener" data-ar="شاهد على نتفليكس">Watch on Netflix</a>
@@ -318,26 +321,9 @@ footer.site { padding-block: 32px 40px; border-top: 1px solid var(--line); color
             </div>
           </article>
           <article class="card">
-            <img class="poster" data-src="BFF_Poster" data-ext="poster" alt="Poster for Best Friends Forever" data-ar-alt="ملصق فيلم أصدقاء للأبد" hidden>
-            <h3 data-ar="أصدقاء للأبد">Best Friends Forever</h3>
-            <p data-ar="حين يهاجمه القلقُ، تجعل كل طريقة تقليدية للتعامل معه أشد ضراوة.">A one-minute film without dialogue. When Anxiety attacks Person, every conventional way of coping makes it strike harder.</p>
-            <div class="links">
-              <a href="https://youtu.be/8O4W0nwX1aQ" target="_blank" rel="noopener" data-ar="شاهد على يوتيوب">Watch on YouTube</a>
-              <a href="https://mariamkhayat.com/best-friends-forever.html" target="_blank" rel="noopener" data-ar="التفاصيل">Details</a>
-            </div>
-          </article>
-          <article class="card">
-            <img class="poster" data-src="LOTH_Poster" data-ext="poster" alt="Poster for Labyrinth of the Heart" data-ar-alt="ملصق فيلم متاهة قلب" hidden>
-            <h3 data-ar="متاهة قلب">Labyrinth of the Heart</h3>
-            <p data-ar="فقدت غريس قلبها. ولكي تستعيده عليها أن تعبر متاهة، وقلبها يغيّر اتجاهه باستمرار.">Grace has lost her heart. To get it back, she has to cross a labyrinth, and her heart keeps changing direction.</p>
-            <div class="links">
-              <a href="https://youtu.be/becQcpYGl-U" target="_blank" rel="noopener" data-ar="شاهد على يوتيوب">Watch on YouTube</a>
-              <a href="https://mariamkhayat.com/labyrinth-of-the-heart.html" target="_blank" rel="noopener" data-ar="التفاصيل">Details</a>
-            </div>
-          </article>
-          <article class="card">
             <img class="poster" data-src="Saleeg_Poster" data-ext="poster" alt="Poster for Saleeg" data-ar-alt="ملصق فيلم سليق" hidden>
             <h3 data-ar="سليق">Saleeg</h3>
+            <p class="role-line" data-ar="منتجة">Producer</p>
             <p data-ar="جدّة وحيدة تعيش في حيّ مليء بالغرباء، تضطر إلى مواجهة استقلاليتها العنيدة حين تتسبّب دون قصد في فوران قدر من الأرز المغلي، فيتحوّل إلى سيل يهدّد بيتها.">A lonely grandmother living in a neighborhood full of strangers must confront her stubbornly independent nature when she accidentally causes a pot of boiling rice to overflow, turning into a flood that threatens her house.</p>
             <div class="links">
               <a href="https://www.netflix.com/watch/81780062" target="_blank" rel="noopener" data-ar="شاهد على نتفليكس">Watch on Netflix</a>
