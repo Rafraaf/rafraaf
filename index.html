@@ -117,6 +117,9 @@ section.block > h2 { font-size: clamp(1.6rem, 3.5vw, 2.1rem); font-weight: 700; 
 .step h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: 4px; }
 .step p { color: var(--muted); }
 
+.zohal-still { margin: 0 0 48px; }
+.zohal-still img { display: block; width: 100%; height: auto; border-radius: 10px; }
+
 .prose { display: grid; gap: 16px; max-width: 40rem; }
 
 /* About page: everything centred */
@@ -256,15 +259,27 @@ footer.site { padding-block: 32px 40px; border-top: 1px solid var(--line); color
         </svg>
       </div>
 
+      <!-- Zohal image: "Zohal Temp Image.jpg" in the assets folder -->
+      <figure class="zohal-still" id="zohal-still" hidden>
+        <img data-src="Zohal Temp Image" data-ext="poster" alt="Artwork from Zohal" data-ar-alt="صورة من فيلم زحل" hidden>
+      </figure>
+
       <section class="block">
         <h2 data-ar="مراحل التطوير">Development</h2>
         <p class="lede" data-ar="أين وصل المشروع الآن">Where the project is right now</p>
         <div class="track">
           <div class="step">
+            <div class="when" data-ar="أغسطس ٢٠٢٦">August 2026</div>
+            <div>
+              <h3 data-ar="القائمة القصيرة، سوق المشاريع في سوق البحر الأحمر">Shortlisted, Red Sea Souk Project Market</h3>
+              <p data-ar="تأهّل المشروع، بوصفه مشروعًا قيد التطوير، إلى المرحلة الثانية من الاختيار في سوق المشاريع. لم تُعقد دورة ٢٠٢٦ من السوق بعد تأجيل مهرجان البحر الأحمر السينمائي الدولي إلى عام ٢٠٢٧.">Shortlisted as a project in development for the second phase of selection for the Project Market. The 2026 Souk did not take place after the Red Sea International Film Festival was postponed to 2027.</p>
+            </div>
+          </div>
+          <div class="step">
             <div class="when" data-ar="سبتمبر إلى ديسمبر ٢٠٢٦">September to December 2026</div>
             <div>
               <h3 data-ar="إقامة فيلا الحِجر الإقليمية لكتابة السيناريو">Villa Hegra Regional Scriptwriting Residency</h3>
-              <p data-ar="مختبر لتطوير الأفلام الروائية الطويلة في فيلا الحِجر بالعُلا، المملكة العربية السعودية، بالشراكة مع فيلم العلا، وتنفيذ Le Groupe Ouest وLIM² (Less is More).">Feature development lab at Villa Hegra in AlUla, Saudi Arabia, in partnership with Film AlUla and delivered by Le Groupe Ouest and LIM² (Less is More).</p>
+              <p data-ar="مختبر لتطوير الأفلام الروائية الطويلة في فيلا الحِجر بالعُلا، المملكة العربية السعودية، بالشراكة مع فيلم العلا، وتنفيذ ⁨Le Groupe Ouest⁩ و⁨LIM² (Less is More)⁩.">Feature development lab at Villa Hegra in AlUla, Saudi Arabia, in partnership with Film AlUla and delivered by Le Groupe Ouest and LIM² (Less is More).</p>
             </div>
           </div>
           <div class="step">
@@ -502,6 +517,9 @@ footer.site { padding-block: 32px 40px; border-top: 1px solid var(--line); color
     loadImg(img, function () { document.getElementById("landing-fallback").hidden = true; });
   });
   document.querySelectorAll("img.poster").forEach(function (img) { loadImg(img); });
+  loadImg(document.querySelector("#zohal-still img"), function () {
+    document.getElementById("zohal-still").hidden = false;
+  });
 
   // Tab icon: find favicon.png in assets/, assets/assets/ or next to index.html
   (function () {
